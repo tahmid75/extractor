@@ -1,12 +1,43 @@
+# dependencies
 node_modules/
+
+# next.js
 .next/
+out/
+
+# production / runtime uploads (generated per session)
 uploads/
-dist/
+
+# testing
 coverage/
 test-results/
 playwright-report/
+blob-report/
+playwright/.cache/
+
+# environment
 .env
-.env.local
+.env.*
+!.env.example
+
+# debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
 *.log
+
+# typescript / build artifacts
+*.tsbuildinfo
+
+# deployment
+.vercel
+
+# os
 .DS_Store
 Thumbs.db
+
+# ide (optional local settings)
+.idea/
+.vscode/*
+!.vscode/extensions.json
